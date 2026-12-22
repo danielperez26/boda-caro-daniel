@@ -23,6 +23,7 @@ export const GUESTS_DATABASE: Record<string, GuestInfo> = {
   "carlo-nicol": { name: "Carlo Secchi y Nicol Vassellini", seats: 2, country: "Caracas" },
   "javier-andrea": { name: "Javier Herrera y Andrea Hernández", seats: 2, country: "Caracas" },
   "nicole-then": { name: "Nicole Then y Johann Sanchez", seats: 2, country: "Caracas" },
+    "ivana-carlos": { name: "Ivana Teppa y Carlos Hernández", seats: 2, country: "Caracas" },
 
 
   //MIAMI-MEXICO
@@ -96,6 +97,7 @@ export const GUESTS_DATABASE: Record<string, GuestInfo> = {
   "aaron-rodriguez": { name: "Aarón Rodríguez", seats: 1, country: "España" },
   "cayetana-guillaume": { name: "Cayetana Fajardo y Guillaume Ayala", seats: 2, country: "España" },
   "eva-alberto": { name: "Eva Tuñon y Alberto Robledo ", seats: 2, country: "España" },
+  "ana-donny": { name: "Ana Valentina Heredia y Donny Angelucci", seats: 2, country: "España" },
 };
 
 export const DEFAULT_GUEST: GuestInfo = {
